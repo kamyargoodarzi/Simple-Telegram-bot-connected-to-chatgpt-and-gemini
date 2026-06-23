@@ -1,0 +1,45 @@
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Secrets and credentials
+secrets.json
+credentials.json
+*.key
+*.pem
+Bot ID.txt
+bot_id.txt
+telegram_token.txt
+api_key.txt
+
+# n8n local data
+.n8n/
+n8n_data/
+database.sqlite
+
+# n8n execution exports that may contain private data
+executions/
+execution-data/
+
+# Raw personal audio samples
+*.ogg
+*.wav
+*.mp3
+*.m4a
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node dependencies, if used
+node_modules/
